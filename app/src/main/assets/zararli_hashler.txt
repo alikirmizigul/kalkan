@@ -1,0 +1,6 @@
+# Kalkan - baslangic imza listesi (SHA-256, satir basina bir tane)
+# "Internetten guncelle" MalwareBazaar'in son eklenen imzalarini buraya ekler.
+# "Dosyadan ekle" ile kendi listenizi (duz metin ya da ZIP) yukleyebilirsiniz.
+#
+# EICAR standart antivirus test dosyasi (zararsiz, test amacli)
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
